@@ -4,4 +4,4 @@ The Activity Tracker displays a weekly view of the user's activities. The user c
 
 The Food Tracker also displays a weekly view. The user can input what they have eaten and it is stored in our database.
 
-The Calorie Calculator uses external APIs to calculate the user's calories. It retrieves the diet information from our SQLite database and adds the calories.
+The Calorie Calculator uses external APIs to calculate the user's calories. The calorie calculator retrieves the diet information from our SQLite database. The first API is the Edamam Recipe Search API, which we use to calculate the calories. We call the API for each item in the user's food tracker, and retrieve the calories.
