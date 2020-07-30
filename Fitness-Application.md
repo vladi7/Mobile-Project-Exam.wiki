@@ -1,6 +1,6 @@
 # The Motivation Behind the Idea and Significance:
 
-    Keeping your body in shape is very important to many people, but it is hard to maintain and a lot of people do not know where to start. In addition, there is a pandemic and many gyms are closed. We designed an app which helps record physical activities, control your diet, get healthy recipes with limiting the amount of calories, and view the current weather(in case someone wants to go for a run). Having everything in one place makes this app convenient for everyday use. Due to the limited deadline and limited availability, lots of other cool features could not be implemented, but we strongly believe we completed a lot in this project, and of course fulfilled all the requirements.
+   Keeping your body in shape is very important to many people, but it is hard to maintain and a lot of people do not know where to start. In addition, there is a pandemic and many gyms are closed. We designed an app which helps record physical activities, control your diet, get healthy recipes with limiting the amount of calories, and view the current weather(in case someone wants to go for a run). Having everything in one place makes this app convenient for everyday use. Due to the limited deadline and limited availability, lots of other cool features could not be implemented, but we strongly believe we completed a lot in this project, and of course fulfilled all the requirements.
 
 # Objectives, Features, and Approaches:
 
