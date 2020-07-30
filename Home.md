@@ -1,4 +1,4 @@
-Our project is centered around the home page. From there, you can access the rest of our app.
+Our project is centered around the home page. From there, you can access the rest of our app. Our app has four views (Food Update/List and Workout Update/List) that are using the Database Handler component to connect to the database. We used external APIs to retrieve weather information and get calorie counts. We used voice recognition to get the user's food information. We used Java threads for our API calls.
 
 The Activity Tracker displays a weekly view of the user's activities. The user can edit this information which gets sent to a database, SQLite. Our database data gets stored for when the user wants to view their recent activities.
 
